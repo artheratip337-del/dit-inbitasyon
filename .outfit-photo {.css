@@ -1,0 +1,9 @@
+.outfit-photo {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 2px solid #ff3333;
+    box-shadow: 0 0 15px rgba(255,0,0,0.3);
+}
