@@ -302,7 +302,12 @@ button:hover {
         So, would you go on a date with me? ❤️
     </div>
 
-    <button onclick="sayYes()">YES, OO, OF COURSE ❤️</button>
+    <div class="buttons">
+        <button onclick="sayYes()">YES, OO, OF COURSE ❤️</button>
+
+        <button id="noButton" onmouseover="moveNo()"
+            onclick="sayYes()">NO 😢</button>
+    </div>
 
     <div id="response">
         It's a date! See you on December 28! ❤️
