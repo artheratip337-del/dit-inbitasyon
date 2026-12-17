@@ -322,6 +322,24 @@ button:hover {
 <script>
 function sayYes() {
     document.getElementById("response").style.display = "block";
+
+    document.getElementById("response").innerHTML =
+        "It's a date! See you on December 28! ❤️";
+}
+
+function moveNo() {
+    const noButton = document.getElementById("noButton");
+
+    noButton.style.position = "fixed";
+
+    const maxX = window.innerWidth - noButton.offsetWidth - 20;
+    const maxY = window.innerHeight - noButton.offsetHeight - 20;
+
+    const x = Math.random() * Math.max(0, maxX);
+    const y = Math.random() * Math.max(0, maxY);
+
+    noButton.style.left = x + "px";
+    noButton.style.top = y + "px";
 }
 </script>
 
