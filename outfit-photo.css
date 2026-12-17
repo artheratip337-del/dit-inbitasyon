@@ -7,3 +7,21 @@
     border: 2px solid #ff3333;
     box-shadow: 0 0 15px rgba(255,0,0,0.3);
 }
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#noButton {
+    background: #444;
+    position: relative;
+    transition: 0.2s;
+}
+
+#noButton:hover {
+    background: #666;
+}
